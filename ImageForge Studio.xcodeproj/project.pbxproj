@@ -1,0 +1,452 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		598156C0B18B4B81B857452B /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06EC419ED91F491A9D690741 /* DesignSystem.swift */; };
+		6E4C182F3FD14BEE9FCBF5B3 /* PaywallWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 154A1DD99D7748A8A1BBD014 /* PaywallWindowController.swift */; };
+		6EF37EEF14CD4EC89005E5A4 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 6CCB7B568E00470BBB9CF359 /* PrivacyInfo.xcprivacy */; };
+		743DFA5061594FB3ADD0D80A /* BatchProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D32EC9766534A5EA876049B /* BatchProcessor.swift */; };
+		9BCA134666804B8E937978E4 /* StudioHomeWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2DA610BF7749B8B98E168E /* StudioHomeWindowController.swift */; };
+		B85070094F5943479065ABFA /* BatchWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF935BF3A6C446FC91004773 /* BatchWindowController.swift */; };
+		ED0E6A8128484C1FB43A804E /* FeatureAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A87A58109CD4CAB9C22BB71 /* FeatureAccess.swift */; };
+		F7DC509C1D3D519B00D4489A /* Credits.rtf in Resources */ = {isa = PBXBuildFile; fileRef = F7DC509B1D3D519B00D4489A /* Credits.rtf */; };
+		F7F1BA7F1D3B9EB2001954B6 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F1BA7E1D3B9EB2001954B6 /* AppDelegate.swift */; };
+		F7F1BA811D3B9EB2001954B6 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F1BA801D3B9EB2001954B6 /* ViewController.swift */; };
+		F7F1BA831D3B9EB2001954B6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F7F1BA821D3B9EB2001954B6 /* Assets.xcassets */; };
+		F7F1BA861D3B9EB2001954B6 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F7F1BA841D3B9EB2001954B6 /* Main.storyboard */; };
+		F7F1BA8F1D3BE3DB001954B6 /* ImageTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F1BA8E1D3BE3DB001954B6 /* ImageTools.swift */; };
+		F7F1BA971D3BE673001954B6 /* GPUImage.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7F1BA961D3BE5B5001954B6 /* GPUImage.framework */; };
+		F7F1BA981D3BE673001954B6 /* GPUImage.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = F7F1BA961D3BE5B5001954B6 /* GPUImage.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		F809C79079F446369801D7BF /* SubscriptionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B435CF52A230430E9243A66B /* SubscriptionStore.swift */; };
+		FAE16D5A1F3ECF31000473F4 /* CustomImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAE16D591F3ECF31000473F4 /* CustomImageView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F7F1BA951D3BE5B5001954B6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7F1BA911D3BE5B5001954B6 /* GPUImageMac.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = BCA3F31C17239B6500E28AEC;
+			remoteInfo = GPUImage;
+		};
+		F7F1BA991D3BE673001954B6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7F1BA911D3BE5B5001954B6 /* GPUImageMac.xcodeproj */;
+			proxyType = 1;
+			remoteGlobalIDString = BCA3F31B17239B6500E28AEC;
+			remoteInfo = GPUImage;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F7F1BA9B1D3BE674001954B6 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				F7F1BA981D3BE673001954B6 /* GPUImage.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		06EC419ED91F491A9D690741 /* DesignSystem.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		154A1DD99D7748A8A1BBD014 /* PaywallWindowController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PaywallWindowController.swift; sourceTree = "<group>"; };
+		5A87A58109CD4CAB9C22BB71 /* FeatureAccess.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FeatureAccess.swift; sourceTree = "<group>"; };
+		6CCB7B568E00470BBB9CF359 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		9D32EC9766534A5EA876049B /* BatchProcessor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BatchProcessor.swift; sourceTree = "<group>"; };
+		AF935BF3A6C446FC91004773 /* BatchWindowController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BatchWindowController.swift; sourceTree = "<group>"; };
+		B435CF52A230430E9243A66B /* SubscriptionStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SubscriptionStore.swift; sourceTree = "<group>"; };
+		CD2DA610BF7749B8B98E168E /* StudioHomeWindowController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = StudioHomeWindowController.swift; sourceTree = "<group>"; };
+		F7DC509B1D3D519B00D4489A /* Credits.rtf */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.rtf; path = Credits.rtf; sourceTree = "<group>"; };
+		F7DC509E1D3D52A600D4489A /* ImageForge Studio.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = "ImageForge Studio.entitlements"; sourceTree = "<group>"; };
+		F7F1BA7B1D3B9EB2001954B6 /* ImageForge Studio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ImageForge Studio.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7F1BA7E1D3B9EB2001954B6 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F7F1BA801D3B9EB2001954B6 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		F7F1BA821D3B9EB2001954B6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F7F1BA851D3B9EB2001954B6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		F7F1BA871D3B9EB2001954B6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F7F1BA8E1D3BE3DB001954B6 /* ImageTools.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ImageTools.swift; sourceTree = "<group>"; };
+		F7F1BA911D3BE5B5001954B6 /* GPUImageMac.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = GPUImageMac.xcodeproj; path = Frameworks/GPUImageMac.xcodeproj; sourceTree = "<group>"; };
+		FAE16D591F3ECF31000473F4 /* CustomImageView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CustomImageView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F7F1BA781D3B9EB2001954B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7F1BA971D3BE673001954B6 /* GPUImage.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F7F1BA721D3B9EB2001954B6 = {
+			isa = PBXGroup;
+			children = (
+				F7F1BA901D3BE59B001954B6 /* Frameworks */,
+				F7F1BA7D1D3B9EB2001954B6 /* ImageForge Studio */,
+				F7F1BA7C1D3B9EB2001954B6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F7F1BA7C1D3B9EB2001954B6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F7F1BA7B1D3B9EB2001954B6 /* ImageForge Studio.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F7F1BA7D1D3B9EB2001954B6 /* ImageForge Studio */ = {
+			isa = PBXGroup;
+			children = (
+				F7DC509E1D3D52A600D4489A /* ImageForge Studio.entitlements */,
+				F7F1BA7E1D3B9EB2001954B6 /* AppDelegate.swift */,
+				F7F1BA801D3B9EB2001954B6 /* ViewController.swift */,
+				06EC419ED91F491A9D690741 /* DesignSystem.swift */,
+				F7F1BA8E1D3BE3DB001954B6 /* ImageTools.swift */,
+				9D32EC9766534A5EA876049B /* BatchProcessor.swift */,
+				AF935BF3A6C446FC91004773 /* BatchWindowController.swift */,
+				5A87A58109CD4CAB9C22BB71 /* FeatureAccess.swift */,
+				154A1DD99D7748A8A1BBD014 /* PaywallWindowController.swift */,
+				CD2DA610BF7749B8B98E168E /* StudioHomeWindowController.swift */,
+				B435CF52A230430E9243A66B /* SubscriptionStore.swift */,
+				FAE16D591F3ECF31000473F4 /* CustomImageView.swift */,
+				F7F1BA821D3B9EB2001954B6 /* Assets.xcassets */,
+				F7F1BA841D3B9EB2001954B6 /* Main.storyboard */,
+				F7F1BA871D3B9EB2001954B6 /* Info.plist */,
+				6CCB7B568E00470BBB9CF359 /* PrivacyInfo.xcprivacy */,
+				F7DC509B1D3D519B00D4489A /* Credits.rtf */,
+			);
+			path = "ImageForge Studio";
+			sourceTree = "<group>";
+		};
+		F7F1BA901D3BE59B001954B6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F7F1BA911D3BE5B5001954B6 /* GPUImageMac.xcodeproj */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F7F1BA921D3BE5B5001954B6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F7F1BA961D3BE5B5001954B6 /* GPUImage.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F7F1BA7A1D3B9EB2001954B6 /* ImageForge Studio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7F1BA8A1D3B9EB2001954B6 /* Build configuration list for PBXNativeTarget "ImageForge Studio" */;
+			buildPhases = (
+				F7F1BA771D3B9EB2001954B6 /* Sources */,
+				F7F1BA781D3B9EB2001954B6 /* Frameworks */,
+				F7F1BA791D3B9EB2001954B6 /* Resources */,
+				F7F1BA9B1D3BE674001954B6 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F7F1BA9A1D3BE673001954B6 /* PBXTargetDependency */,
+			);
+			name = "ImageForge Studio";
+			productName = "ImageForge Studio";
+			productReference = F7F1BA7B1D3B9EB2001954B6 /* ImageForge Studio.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F7F1BA731D3B9EB2001954B6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0730;
+				LastUpgradeCheck = 1020;
+				ORGANIZATIONNAME = "Cezar Popescu";
+				TargetAttributes = {
+					F7F1BA7A1D3B9EB2001954B6 = {
+						CreatedOnToolsVersion = 7.3.1;
+						DevelopmentTeam = 8446SFWY36;
+						LastSwiftMigration = 1020;
+						ProvisioningStyle = Automatic;
+						SystemCapabilities = {
+							com.apple.Sandbox = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = F7F1BA761D3B9EB2001954B6 /* Build configuration list for PBXProject "ImageForge Studio" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F7F1BA721D3B9EB2001954B6;
+			productRefGroup = F7F1BA7C1D3B9EB2001954B6 /* Products */;
+			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = F7F1BA921D3BE5B5001954B6 /* Products */;
+					ProjectRef = F7F1BA911D3BE5B5001954B6 /* GPUImageMac.xcodeproj */;
+				},
+			);
+			projectRoot = "";
+			targets = (
+				F7F1BA7A1D3B9EB2001954B6 /* ImageForge Studio */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXReferenceProxy section */
+		F7F1BA961D3BE5B5001954B6 /* GPUImage.framework */ = {
+			isa = PBXReferenceProxy;
+			fileType = wrapper.framework;
+			path = GPUImage.framework;
+			remoteRef = F7F1BA951D3BE5B5001954B6 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXReferenceProxy section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F7F1BA791D3B9EB2001954B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7F1BA831D3B9EB2001954B6 /* Assets.xcassets in Resources */,
+				6EF37EEF14CD4EC89005E5A4 /* PrivacyInfo.xcprivacy in Resources */,
+				F7DC509C1D3D519B00D4489A /* Credits.rtf in Resources */,
+				F7F1BA861D3B9EB2001954B6 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F7F1BA771D3B9EB2001954B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7F1BA811D3B9EB2001954B6 /* ViewController.swift in Sources */,
+				FAE16D5A1F3ECF31000473F4 /* CustomImageView.swift in Sources */,
+				F7F1BA8F1D3BE3DB001954B6 /* ImageTools.swift in Sources */,
+				598156C0B18B4B81B857452B /* DesignSystem.swift in Sources */,
+				743DFA5061594FB3ADD0D80A /* BatchProcessor.swift in Sources */,
+				B85070094F5943479065ABFA /* BatchWindowController.swift in Sources */,
+				6E4C182F3FD14BEE9FCBF5B3 /* PaywallWindowController.swift in Sources */,
+				ED0E6A8128484C1FB43A804E /* FeatureAccess.swift in Sources */,
+				F809C79079F446369801D7BF /* SubscriptionStore.swift in Sources */,
+				9BCA134666804B8E937978E4 /* StudioHomeWindowController.swift in Sources */,
+				F7F1BA7F1D3B9EB2001954B6 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F7F1BA9A1D3BE673001954B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = GPUImage;
+			targetProxy = F7F1BA991D3BE673001954B6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		F7F1BA841D3B9EB2001954B6 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F7F1BA851D3B9EB2001954B6 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		F7F1BA881D3B9EB2001954B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F7F1BA891D3B9EB2001954B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+			};
+			name = Release;
+		};
+		F7F1BA8B1D3B9EB2001954B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "ImageForge Studio/ImageForge Studio.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 8446SFWY36;
+				INFOPLIST_FILE = "ImageForge Studio/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dayonesoftware.imageforgestudio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F7F1BA8C1D3B9EB2001954B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "ImageForge Studio/ImageForge Studio.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 8446SFWY36;
+				INFOPLIST_FILE = "ImageForge Studio/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dayonesoftware.imageforgestudio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F7F1BA761D3B9EB2001954B6 /* Build configuration list for PBXProject "ImageForge Studio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7F1BA881D3B9EB2001954B6 /* Debug */,
+				F7F1BA891D3B9EB2001954B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7F1BA8A1D3B9EB2001954B6 /* Build configuration list for PBXNativeTarget "ImageForge Studio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7F1BA8B1D3B9EB2001954B6 /* Debug */,
+				F7F1BA8C1D3B9EB2001954B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F7F1BA731D3B9EB2001954B6 /* Project object */;
+}
